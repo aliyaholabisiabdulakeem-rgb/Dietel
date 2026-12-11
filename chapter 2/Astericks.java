@@ -1,0 +1,32 @@
+public class Astericks{
+    public static void main(String[] args){
+
+System.out.printf("   ****%n ******%n*******%n ******%n  ****%n");
+
+System.out.print("b");
+System.out.print("*");
+System.out.print("***");
+System.out.print("*****");
+System.out.print("****");
+System.out.println("**");
+
+
+System.out.print("b");
+System.out.print("*");
+System.out.print("***");
+System.out.print("*****");
+System.out.print("****");
+System.out.println("**");
+
+
+System.out.print("b");
+System.out.print("*");
+System.out.println("***");
+System.out.println("*****");
+System.out.print("****");
+System.out.println("**");
+
+System.out.print("b");
+System.out.printf("%s%n%s%n%s%n%s%n", "*", " ***", "*****", " ***", "*");
+}
+}

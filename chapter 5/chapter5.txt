@@ -1,0 +1,215 @@
+        (5.1)
+a) for statement and while statements.
+b) after
+c) switch
+d) continue
+e) conditional (and)
+f) false
+g) static methods
+
+
+         (5.2)
+a) false: default case is optional
+b) false: The break statement is used to exit the switch statement
+c) false: since it is the "and" operation both conditions must be true
+d) True
+e) True
+f) false: switch statement does not test for range
+g) True
+
+
+
+            (5.3)
+a) int sum = 0;
+    for (int count = 1; count <= 99; count += 2) {
+    sum += count;
+    }
+
+b) double result = Math.pow(2.5, 3);
+
+c) int i = 1;
+    while (i <= 20) {
+    System.out.print(i);
+    if (i % 5 == 0) {
+    System.out.println();
+    }
+    else {
+    System.out.print('\t');
+    }
+    ++i;
+    }
+
+d) for (int i = 1; i <= 20; i++) {
+    System.out.print(i);
+    if (i % 5 == 0) {
+    System.out.println();
+    }
+    else {
+    System.out.print('\t');
+    }
+    }
+
+
+
+            (5.4)
+a) Error: The semicolon after the while header causes an infinite loop, and there’s a miss-
+ing left brace.
+Correction: Replace the semicolon by a {, or remove both the ; and the }.
+
+b) Error: Using a floating-point number to control a for statement may not work, because
+floating-point numbers are represented only approximately by most computers.
+Correction: Use an integer, and perform the proper calculation to get the values you de-
+sire, as in:
+for (k = 1; k != 10; k++) {
+System.out.println((double) k / 10);
+}
+
+c) Error: The missing code is the break statement in the statements for the first case.
+Correction: Add a break statement at the end of the statements for the first case. This
+omission is not necessarily an error if you want the statement of case 2: to execute every
+time the case 1: statement executes.
+
+
+d) Error: An improper relational operator is used in the while’s continuation condition.
+   Correction: Use <= rather than <, or change 10 to 11.
+
+
+
+
+            (5.5 to 5.8)
+The four basic element of counter controlled iteration is the control variable is the variable or name that keeps how many times a loop will run, the initial value where the loops starts from, the increment by which the control variable is modified each time through the loop and the loop-continuation condition that determines whether loop should continue.
+contrast -> for statements are used for counter-controlled iteration and while statements for sentinel-controlled iteration. similarities -> they are both used to control flow of statement in programming to repeat a block of code.
+The do while loop because it will run the code before testing the condition.
+contrast -> The break statement, when executed causes immediate exit from that statement while the continue statement when executed skips the loop’s remaining body statements and proceeds with its next iteration. similarities -> they are both used to alter a sequential execution of loop.
+
+
+
+            (5.19)
+when i = 2, j = 3, k = 2, m = 2.
+
+
+a) System.out.println(i == 2);  // true
+b) System.out.println(j == 5);  // false
+c) System.out.println((i >= 0) && (j <= 3));  // true
+d) System.out.println((m <= 100) & (k <= m));  // true
+e) System.out.println((j >= i) || (k != m));  // true
+f) System.out.println((k + i < j) | (4 - j >= k));  // false
+g) System.out.println(!(k > j));  // true
+
+
+            (5.23)
+a) !(x < 5) && !(y >= 7) -> !((x<5) || (y >= 7))
+b) !(a == b) || !(g != 5) -> !((a == b) && (g != 5))
+c) !((x <= 8) && (y > 4)) -> !(x <= 8) || !(y > 4)
+d) !((i > 4) || (j <= 6)) -> !(i > 4) && !(j <= 6)
+
+
+
+
+            (5.27)
+for (i = 1; i <= 5; i++) {
+for (j = 1; j <= 3; j++) {
+for (k = 1; k <= 4; k++) {
+System.out.print('*');
+}
+System.out.println();
+}
+System.out.println();
+}
+}
+}
+// it prints 4 * per 5 group
+
+
+
+public class Task5_9{
+public static void main(String[] args){
+
+// a)
+//while(i = 1; i <= 10, i+)
+//    System.out.println(i);
+  
+  int i = 1;
+while(i <= 10){
+System.out.println(i);
+i++; 
+}
+
+// b)
+// switch(value){
+//    Case value < 0:
+//        System.out.println("Negative");
+//    Case 0:
+//        System.out.println("Zero");
+
+//}
+
+switch (value) {
+  case 0:
+    System.out.println("Zero");
+    break;
+  default:
+    System.out.println("Negative");
+    break;
+}
+
+
+// c)
+//for (int i = 19; i > 1; i =+ 1)
+//System.out.println(i);
+
+for (int i = 19; i >= 1; i -= 2) {
+  System.out.println(i);
+}
+
+
+// d)
+//counter = 0;
+//do {
+//System.out.println(counter + 1);
+//counter += 2;
+//} while (counter <= 51);
+
+
+int counter = 2;
+do {
+  System.out.println(counter);
+  counter += 2;
+} 
+while (counter <= 50);
+
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

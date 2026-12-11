@@ -1,0 +1,45 @@
+            (3.1)
+a) public 
+b) class
+c) new
+d) type, name
+e) default package
+f) float, double
+g) double-precision
+h) nextDouble
+i) modifier
+j) void
+k) nextLine
+l) java.lang
+m) import declaration
+n) floating-point number
+o) single
+p) %f
+q) primitive, reference.
+
+
+
+            (3.2)
+a) False: By convention, method names begin with a lowercase first letter and all subsequent words in the name begin with a capital first letter
+b) True
+c) True
+d) False: A reference to an object is required to invoke the object’s methods
+e) False: Such variables are called local variables and can be used only in the method in which they’re declare
+f) True
+g) False: Primitive-type instance variables are initialized by default. Each local variable must explicitly be   assigned a value
+h) True
+i) True
+j) True
+k) False: Such literals are of type double by default.
+
+
+ 
+            (3.3)
+A local variable is declared in the body of a method and can be used only from the point at which it’s declared through the end of the method declaration.
+ An instance variable is declared in aclass, but not in the body of any of the class’s methods. Also, instance variables are accessible to all methods of the class. 
+
+
+            (3.4)
+A parameter represents additional information that a method requires to perform its task.Each parameter required by a method is specified in the method’s declaration.
+ An argument is theactual value for a method parameter. When a method is called, the argument values are passed to
+the corresponding parameters of the method so that it can perform its task.

@@ -1,0 +1,123 @@
+        (2.1)
+
+a. left brace and right brace
+b. if
+c. slash(//)
+d. Space characters, newlines and tabs
+e. Keywords
+f. main
+g. System.out.print, System.out.println and System.out.printf
+
+
+        (2.2)
+a. False: Comments do not cause any action to be performed when the program executes but thsy are used to document programs for readability.
+b. True
+c. False: for java variable are distinct because java is case sentitive
+d. False: modulo operator can also be used for non integer
+e. False: *, /, % have higher precedence that that of + and -
+f. False: Underscore is not valid in java
+
+
+        (2.3)
+a. int c = 0;
+   int thisIsAVariable = 0;
+   int q76354 = 0;
+   int number = 0;
+
+b. System.out.println("Enter an integer: ");
+c. int number = input.nextInt();
+d. System.out.println("This is a Java program");
+e. System.out.printf("%s%n%s%n", "This is a Java", "program");
+f. if(number != 7){
+   System.out.print("The variable number is not equal to 7");
+   }
+
+
+        (2.4)
+a. error: semicolon after an if statement
+   correction: remove the semicolon
+b. error: the operator is not correct
+   correction: change the operator to >=
+
+
+        (2.7)
+a. comment
+b. if statement
+c. division(/) and modulo(%)
+d. innermost
+e. variable
+
+
+        (2.8)
+a. System.out.print(""Enter an integer: ");
+b. int a = b * c;
+c. // this profam performs a simple payroll payment
+
+
+        (2.9)
+a. False: * and / has the higher precedence than +, so they will be executed first
+b. True
+c. False: Division has the higher precedence
+d. True
+
+
+        (2.10)
+a. x = 10
+b. Value of 5 * 1 is 5
+c. x is 5 and y is 1
+d. 6is not equal to 5
+
+
+        (2.11)
+a. all
+
+
+        (2.12)
+a and d
+
+        (2.13)
+the first output will be 13 while the second output will be 14 because multiplication has the highest precedence that addition 
+
+
+        (2.19)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
